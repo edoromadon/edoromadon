@@ -25,8 +25,8 @@ Halo! Saya **./MR . E**, kreator dan builder dari Indonesia. Saya membangun **sk
   <summary><h2>📘 Proyek Unggulan Saya</h2></summary>
 
   <p align="left">
-    <a href="https://github.com/edoromadon/skills"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=edoromadon&repo=skills&theme=tokyonight&hide_border=true" alt="skills" /></a>
-    <a href="https://github.com/edoromadon/baileysku"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=edoromadon&repo=baileysku&theme=tokyonight&hide_border=true" alt="baileysku" /></a>
+    <a href="https://github.com/edoromadon/skills"><img width="400" src="https://github-stats-extended.vercel.app/api/pin/?username=edoromadon&repo=skills&theme=tokyonight&hide_border=true" alt="skills" /></a>
+    <a href="https://github.com/edoromadon/baileysku"><img width="400" src="https://github-stats-extended.vercel.app/api/pin/?username=edoromadon&repo=baileysku&theme=tokyonight&hide_border=true" alt="baileysku" /></a>
   </p>
 
   <p align="left">
@@ -78,8 +78,8 @@ Halo! Saya **./MR . E**, kreator dan builder dari Indonesia. Saya membangun **sk
   <summary><h2>📊 Statistik GitHub</h2></summary>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=edoromadon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edoromadon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img src="https://github-stats-extended.vercel.app/api?username=edoromadon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=edoromadon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   </p>
 
   <p align="center">
