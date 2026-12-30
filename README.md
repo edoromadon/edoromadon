@@ -2,6 +2,8 @@
 
 # ./MR . E
 
+<img src="assets/logo.png" width="180" alt="./MR . E logo" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=AI+Agent+Skills+Builder;Video+%26+Content+Automation;Telegram+Bot+Developer;Kreator+Konten+Indonesia" alt="typing" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=edoromadon&style=flat-square&color=7c3aed)
